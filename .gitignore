@@ -1,0 +1,12 @@
+# JetBrains Rider / IntelliJ IDEA
+.idea/
+*.user
+*.DotSettings.user
+Folder.DotSettings.user
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio cache
+.vs/
